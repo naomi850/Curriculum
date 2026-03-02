@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Generador de Currículum 🦆</title>
+
+  <!-- Fuente -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>Generador de Currículum</h1>
+
+    <form id="cvForm">
+      <div class="group">
+        <label>Nombre Completo</label>
+        <input type="text" id="name" required>
+      </div>
+
+      <div class="group">
+        <label>Correo Electrónico</label>
+        <input type="email" id="email" required>
+      </div>
+
+      <div class="group">
+        <label>Teléfono</label>
+        <input type="text" id="phone" required>
+      </div>
+
+      <div class="group">
+        <label>Perfil Profesional</label>
+        <textarea id="profile"></textarea>
+      </div>
+
+      <div class="group">
+        <label>Educación</label>
+        <textarea id="education"></textarea>
+      </div>
+
+      <div class="group">
+        <label>Experiencia Laboral</label>
+        <textarea id="experience"></textarea>
+      </div>
+
+      <div class="group">
+        <label>Habilidades</label>
+        <textarea id="skills"></textarea>
+      </div>
+
+      <button type="button" onclick="generatePDF()">
+        Generar CV en PDF
+      </button>
+    </form>
+  </main>
+
+  <!-- jsPDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
